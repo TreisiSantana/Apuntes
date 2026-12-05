@@ -1,3 +1,2 @@
-Programación Orientada a Objetos
-Principios SOLID
-Patrones de Diseño
+ingeniero en software
+Docker y CI/CD
