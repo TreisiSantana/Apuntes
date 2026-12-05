@@ -1,2 +1,4 @@
 ingeniero en software
 Docker y CI/CD
+carrera: [Marketing digital]
+Expectativas del curso: [Aprender a programar]
